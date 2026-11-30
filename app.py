@@ -32,7 +32,7 @@ ai_mode = st.sidebar.radio(
 )
 
 if ai_mode == "Groq (Free)":
-    st.sidebar.markdown("🚀 **Groq** · Model: `llama-3.1-8b-instant`")
+    st.sidebar.markdown("🚀 **Groq** · Model: `openai/gpt-oss-20b` (auto-fallback)")
     api_key = st.sidebar.text_input("Enter Groq API Key", type="password", help="Get your key at console.groq.com")
     ai_provider = "groq"
 elif ai_mode == "Gemini (Free)":

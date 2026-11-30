@@ -72,7 +72,7 @@ The dashboard supports multiple AI providers for event diagnosis:
 
 | Provider | Model | Cost | Get Key |
 |---|---|---|---|
-| **Groq** ⭐ Recommended | Llama 3.1 8B Instant | Free | [console.groq.com](https://console.groq.com) |
+| **Groq** ⭐ Recommended | OpenAI GPT-OSS 20B (with fallback) | Free | [console.groq.com](https://console.groq.com) |
 | **Gemini** | Gemini 1.5 Flash | Free | [aistudio.google.com](https://aistudio.google.com) |
 | **OpenAI** | GPT-3.5 Turbo | Paid | [platform.openai.com](https://platform.openai.com) |
 | **Ollama** | Llama 3.2 | Free (local only) | — |
